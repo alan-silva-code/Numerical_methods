@@ -34,7 +34,7 @@ class Rotation:
         return R @ self.sigma
 
 
-# SUBCLASSE: QUATERNION ROTATION codificam informações sobre uma rotação do ângulo do eixo em torno de um eixo arbitrário.
+# SUBCLASSE: QUATERNION ROTATION codifica informações sobre uma rotação do ângulo do eixo em torno de um eixo arbitrário.
 
 class QuaternionRotation(Rotation):
 
